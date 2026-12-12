@@ -1,0 +1,149 @@
+
+.products-section {
+  padding: 70px 6%;
+  background: #f8fafc;
+}
+
+.products-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.products-heading span {
+  color: #2563eb;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.products-heading h2 {
+  font-size: 36px;
+  margin: 12px 0;
+  color: #172554;
+}
+
+.products-heading p {
+  color: #64748b;
+  font-size: 16px;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.product-image {
+  height: 220px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-image img {
+  max-width: 100%;
+  max-height: 180px;
+  object-fit: contain;
+}
+
+.product-info {
+  padding: 20px;
+}
+
+.product-info h3 {
+  font-size: 15px;
+  line-height: 1.5;
+  height: 45px;
+  overflow: hidden;
+}
+
+.product-rating {
+  color: #d97706;
+  margin: 12px 0;
+  font-size: 13px;
+}
+
+.product-info h4 {
+  color: #2563eb;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.product-info button {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.product-info button:hover {
+  background: #1d4ed8;
+}
+
+.loading,
+.error {
+  text-align: center;
+  padding: 50px;
+}
+
+@media (max-width: 1000px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .products-heading h2 {
+    font-size: 28px;
+  }
+}
+.product-search {
+  display: flex;
+  justify-content: center;
+  margin: 25px auto 35px;
+  width: 90%;
+  max-width: 500px;
+}
+
+.product-search input {
+  width: 100%;
+  padding: 14px 18px;
+  border: 1px solid #d1d5db;
+  border-radius: 30px;
+  outline: none;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.product-search input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 8px rgba(37, 99, 235, 0.2);
+}
+
+.no-products {
+  text-align: center;
+  color: #666;
+  font-size: 17px;
+  margin: 30px;
+}

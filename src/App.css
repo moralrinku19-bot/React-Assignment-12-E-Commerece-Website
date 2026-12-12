@@ -1,0 +1,98 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.hero {
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  padding: 60px 8%;
+  background: linear-gradient(
+    120deg,
+    #dbeafe,
+    #eff6ff,
+    #e0e7ff
+  );
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero-content span {
+  color: #2563eb;
+  font-weight: 700;
+  letter-spacing: 3px;
+  font-size: 14px;
+}
+
+.hero-content h1 {
+  font-size: 52px;
+  line-height: 1.2;
+  margin: 22px 0;
+  color: #172554;
+}
+
+.hero-content p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #475569;
+  margin-bottom: 30px;
+}
+
+.hero-content button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 15px 32px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-content button:hover {
+  background: #1d4ed8;
+  transform: translateY(-3px);
+}
+
+.products-section {
+  min-height: 260px;
+  padding: 60px 8%;
+  background: #ffffff;
+  text-align: left;
+}
+
+.products-section h2 {
+  color: #172554;
+  font-size: 32px;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    min-height: 420px;
+    padding: 40px 6%;
+  }
+
+  .hero-content h1 {
+    font-size: 36px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+}
